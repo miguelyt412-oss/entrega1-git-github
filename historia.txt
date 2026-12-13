@@ -1,0 +1,34 @@
+HISTÒRIA DE GIT
+===============
+
+Qui el va crear?
+----------------
+Git el va crear Linus Torvalds, el creador del nucli (kernel) de Linux,
+l'abril de 2005.
+
+Per què?
+--------
+Fins aleshores, el desenvolupament del kernel de Linux feia servir un sistema
+de control de versions de pagament anomenat BitKeeper. El 2005 l'empresa
+propietària va retirar la llicència gratuïta a la comunitat de Linux, i
+Torvalds va decidir crear la seva pròpia eina. Els objectius eren:
+  - Velocitat.
+  - Disseny senzill.
+  - Suport per a desenvolupament no lineal (milers de branques en paral·lel).
+  - Ser totalment distribuït (cada còpia té tot l'historial).
+  - Poder gestionar projectes molt grans com el kernel de Linux.
+
+Poques setmanes després Git ja gestionava el seu propi codi, i al juliol de
+2005 Torvalds en va cedir el manteniment a Junio Hamano, que encara el manté.
+
+Per a què serveix avui?
+-----------------------
+Git és el sistema de control de versions més utilitzat del món. Serveix per:
+  - Desar l'historial de tots els canvis d'un projecte i poder tornar enrere.
+  - Treballar en equip sense trepitjar-se el codi, gràcies a les branques.
+  - Fusionar (merge) el treball de diferents persones.
+  - Sincronitzar el codi amb repositoris remots com GitHub, GitLab o Bitbucket.
+
+Plataformes com GitHub (2008) s'han construït al voltant de Git i avui són la
+base del desenvolupament de programari, tant en empreses com en projectes
+de codi obert.
