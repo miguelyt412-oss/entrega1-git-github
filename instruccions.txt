@@ -1,0 +1,47 @@
+ORDRES PRINCIPALS DE GIT
+========================
+
+git init      - Inicialitza un repositori nou a la carpeta actual.
+                Exemple: git init
+
+git clone     - Copia un repositori remot a l'ordinador.
+                Exemple: git clone https://github.com/miguelyt412-oss/entrega1-git-github.git
+
+git status    - Mostra els canvis pendents (fitxers modificats, nous o preparats).
+                Exemple: git status
+
+git add       - Afegeix fitxers a l'índex (staging area) per incloure'ls al proper commit.
+                Exemple: git add instruccions.txt   |   git add .   (tots els fitxers)
+
+git commit    - Desa una "foto" dels canvis preparats a l'historial, amb un missatge.
+                Exemple: git commit -m "Afegit fitxer d'instruccions"
+
+git log       - Mostra l'historial de commits.
+                Exemple: git log --oneline --graph --all
+
+git branch    - Llista, crea o esborra branques.
+                Exemple: git branch historia-git   |   git branch -d historia-git
+
+git checkout  - Canvia de branca (o crea i canvia amb -b).
+                Exemple: git checkout instruccions-git   |   git checkout -b nova-branca
+
+git switch    - Alternativa moderna a checkout per canviar de branca.
+                Exemple: git switch main
+
+git merge     - Fusiona una branca amb la branca actual.
+                Exemple: git checkout main  ->  git merge instruccions-git
+
+git pull      - Baixa els canvis del repositori remot i els fusiona amb la branca local.
+                Exemple: git pull origin main
+
+git fetch     - Baixa els canvis del remot sense fusionar-los.
+                Exemple: git fetch origin
+
+git push      - Puja els commits locals al repositori remot.
+                Exemple: git push origin main
+
+git remote    - Gestiona les connexions amb repositoris remots.
+                Exemple: git remote -v
+
+git diff      - Mostra les diferències entre versions.
+                Exemple: git diff
